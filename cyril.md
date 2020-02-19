@@ -25,6 +25,5 @@ The values and the notation.
    "value":"2.2",
    "notation":"Bar"
  },
-...
 ]
 ```
