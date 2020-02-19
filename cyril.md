@@ -8,8 +8,8 @@ Also a MPU with enough I\O (Inputs and Outputs) and ADC's (Analog to Digital Con
 A other idea is to use an off the chip ADC. With this setup the overall cost will be reduced, especially is the sensor has its own ADC or is digital. Also dedicated ADC's are more accurate than the ADC of the MPU.
 
 ## Data
-I would send the data as a JSON object, with every MPU and sensor having it's own ID.
-The values and the notation.
+I would send the data as a JSON object, with every sensor having it's own ID
+a values and the notation. In this way one MPU can have more than one sensor and also send the individual sensor data on different moments in time.
 
 ### Example
 
