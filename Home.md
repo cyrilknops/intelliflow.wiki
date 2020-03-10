@@ -3,4 +3,4 @@ The intention of this project is to connect fluid sensors to the web. With the u
 
 ## Setup
 [Protobuf](https://github.com/cyrilknops/intelliflow/wiki/protobuf)
-
+[MQTT](https://github.com/cyrilknops/intelliflow/wiki/mqtt)
