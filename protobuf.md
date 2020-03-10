@@ -1,3 +1,1 @@
-# Protobuf
-
-The high speed data structure
+## The high speed data structure
